@@ -1,0 +1,6 @@
+{
+  "scope": "x_1851703_sn_watch",
+  "scopeId": "021a97bb17934b4184268cf13aa267cf",
+  "name": "SN-Observer",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
